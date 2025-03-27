@@ -3,8 +3,8 @@
 
 #利用したもの
 Rustクレート:
-> rand 0.8.3
-> rand_distr: 0.4.3
+ rand 0.8.3
+ rand_distr: 0.4.3
 
 訓練用データ:
-> [EMNISTデータベース](https://www.nist.gov/itl/products-and-services/emnist-dataset)
+ [EMNISTデータベース](https://www.nist.gov/itl/products-and-services/emnist-dataset)
